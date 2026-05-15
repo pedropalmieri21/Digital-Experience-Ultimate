@@ -36,7 +36,8 @@
 <br>
 <br>
 <h1 align="center">
-Introdução</h1><br>
+  Introdução
+</h1>
 <h3>Neste projeto, eu desenvolvi um reprodutor de músicas utilizando o Arduino UNO, com o objetivo de simular um pequeno player de áudio capaz de tocar melodias armazenadas na memória do microcontrolador. A ideia principal foi criar um sistema interativo em que o usuário pudesse navegar entre diferentes músicas, selecionar uma faixa e controlar a reprodução utilizando botões. Para isso, utilizei um display LCD 16x2 para exibir o menu e o nome das músicas selecionadas.<br>
 O problema que eu precisava resolver era criar um sistema funcional que reproduzisse músicas de forma organizada, permitindo também controle de play, pause e stop, além de indicar o estado do sistema por meio de LEDs.
 Os principais objetivos do projeto foram: Criar um menu de seleção de músicas em um LCD 16x2, permitir navegação entre músicas com botões, reproduzir melodias armazenadas na memória do Arduino, implementar controle de reprodução (play, pause e stop), utilizar LEDs para indicar o estado do sistema e desenvolver um projeto funcional utilizando Arduino UNO.<br>
