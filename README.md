@@ -64,7 +64,7 @@ Depois disso, fui implementando os botões de navegação e testando cada um sep
 <h1 align="center">
   Experimentos
 </h1>
-<h3>Durante o desenvolvimento, eu realizei vários testes para garantir que o projeto estava funcionando corretamente.<br>
+<h3>Durante o desenvolvimento, eu realizei vários testes para garantir que o projeto estava funcionando corretamente.
 <h2>Teste do menu<br>
 Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br>
 
