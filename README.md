@@ -9,7 +9,7 @@
 
 
 <h2 align="center">Tema:
-<h2>Reprodutor de músicas
+<h2 align="center">Reprodutor de músicas
 <br>
 <br>
 <br>
@@ -19,7 +19,7 @@
 
 
 
-<img width="277" height="182" alt="Logo FEI" src="https://github.com/user-attachments/assets/fee03479-f63a-45fb-90e5-fb56dd89b292" />
+<img align="center" width="277" height="182" alt="Logo FEI" src="https://github.com/user-attachments/assets/fee03479-f63a-45fb-90e5-fb56dd89b292" />
 
 
 
@@ -28,11 +28,11 @@
 
 
 
-<h2>Pedro Palmieri Louro<br>
+<h2 align="center">Pedro Palmieri Louro<br>
 <br>
 <br>
 
-<h2>52.225.012-5<br>
+<h2 align="center">RA:52.225.012-5<br>
 <br>
 <br>
 <h1 align="center">
