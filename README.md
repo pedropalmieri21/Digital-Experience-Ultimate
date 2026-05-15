@@ -57,7 +57,7 @@ Os principais objetivos do projeto foram: Criar um menu de seleção de músicas
 
 <h2>Métodos de desenvolvimento<br>
 <h3>Eu comecei o projeto montando o circuito no Tinkercad, conectando todos os componentes ao Arduino UNO. Primeiro, fiz a ligação do LCD para garantir que o menu pudesse ser exibido corretamente.
-Depois disso, fui implementando os botões de navegação e testando cada um separadamente para garantir que estavam funcionando corretamente. Em seguida, adicionei o buzzer para a reprodução das músicas.<br>
+Depois disso, fui implementando os botões de navegação e testando cada um separadamente para garantir que estavam funcionando corretamente. Em seguida, adicionei o buzzer para a reprodução das músicas.<br><br>
 
 <img width="595" height="342" alt="Foto 1" src="https://github.com/user-attachments/assets/b515979a-702f-4e78-8db9-44751b02ed93" />
 
@@ -67,7 +67,7 @@ Depois disso, fui implementando os botões de navegação e testando cada um sep
 <h3>Durante o desenvolvimento, eu realizei vários testes para garantir que o projeto estava funcionando corretamente.
 
 
-<h2>Teste do menu<br>
+<h2>Teste do menu<br><br>
 Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br><br>
 
 <img width="439" height="196" alt="foto 2" src="https://github.com/user-attachments/assets/ae198827-dbb4-49bd-bf2f-7c7ec2b93805" />
