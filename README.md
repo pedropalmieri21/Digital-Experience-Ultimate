@@ -59,7 +59,7 @@ Os principais objetivos do projeto foram: Criar um menu de seleção de músicas
 <h3>Eu comecei o projeto montando o circuito no Tinkercad, conectando todos os componentes ao Arduino UNO. Primeiro, fiz a ligação do LCD para garantir que o menu pudesse ser exibido corretamente.
 Depois disso, fui implementando os botões de navegação e testando cada um separadamente para garantir que estavam funcionando corretamente. Em seguida, adicionei o buzzer para a reprodução das músicas.<br>
 
-
+<img width="595" height="342" alt="Foto 1" src="https://github.com/user-attachments/assets/b515979a-702f-4e78-8db9-44751b02ed93" />
 
 <h1 align="center">
   Experimentos
@@ -70,14 +70,22 @@ Depois disso, fui implementando os botões de navegação e testando cada um sep
 <h2>Teste do menu<br>
 Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br>
 
+<img width="439" height="196" alt="foto 2" src="https://github.com/user-attachments/assets/ae198827-dbb4-49bd-bf2f-7c7ec2b93805" />
 
+<img width="440" height="196" alt="foto 3" src="https://github.com/user-attachments/assets/fc4ea8a4-fef5-441d-8ed8-ef9804091ed6" />
 
 <h2>Teste de reprodução<br>
 <h3>Depois, eu testei a reprodução das músicas utilizando o buzzer, verificando se as melodias estavam sendo executadas corretamente.<br>
 
+<img width="287" height="156" alt="Foto 4" src="https://github.com/user-attachments/assets/2d215c02-d08a-4564-98f1-b76d9d2c6677" />
+
+<img width="444" height="201" alt="foto 5" src="https://github.com/user-attachments/assets/63659ff0-c0b3-4f35-b46f-6b9b010f3ad1" />
+
 
 <h2>Teste de stop<br>
 <h3>Também testei o botão de stop, que deveria interromper a música e voltar para o menu principal.<br>
+
+<img width="439" height="196" alt="foto 6" src="https://github.com/user-attachments/assets/34069ea9-dde5-44e6-97e9-b7ae75fbe3d9" />
 
 
 <h2>Observações durante os testes<br>
