@@ -1,0 +1,290 @@
+#include <LiquidCrystal.h>
+
+// LCD
+LiquidCrystal lcd(A1, A2, A3, A4, A5, 13);
+
+// botao
+#define BTN_UP 6
+#define BTN_DOWN 7
+#define BTN_PLAY 8
+#define BTN_STOP 9
+
+// hardware
+#define BUZZ 11
+#define LED_ON 12
+#define LED_OFF 10
+
+// estados do aparelho
+enum Sistema {
+  MENU,
+  PLAYING,
+  PAUSE
+};
+
+Sistema sistema = MENU;
+
+// estrutura das musicas
+struct Musica {
+  const char* nome;
+  int (*dados)[2];
+  int quantidade;
+};
+
+// musicas
+
+int naruto[][2] = {
+  {659,180},{784,180},{880,180},{784,180},
+  {659,180},{587,180},{659,180},{784,180},
+  {880,250},{988,250},{880,250},{784,350}
+};
+
+int attack[][2] = {
+  {392,200},{440,200},{523,200},{587,200},
+  {659,300},{587,200},{523,200},{440,200},
+  {392,200},{440,200},{523,250},{659,400}
+};
+
+int dragon[][2] = {
+  {523,180},{659,180},{784,180},{659,180},
+  {523,180},{659,180},{784,220},{880,250},
+  {784,220},{659,220},{523,350}
+};
+
+int batman[][2] = {
+  {196,300},{196,300},{233,400},
+  {196,300},{196,300},{233,400},
+  {196,300},{185,300},{196,500}
+};
+
+int wii[][2] = {
+  {523,180},{659,180},{784,180},{659,180},
+  {523,180},{659,180},{784,220},{988,300},
+  {784,220},{659,220},{523,400}
+};
+
+// playlist
+
+Musica playlist[] = {
+  {"Naruto", naruto, 12},
+  {"Attack Titan", attack, 12},
+  {"Dragon Ball", dragon, 11},
+  {"Batman", batman, 9},
+  {"Wii Sports", wii, 11}
+};
+
+// controle
+
+int musicaAtual = 0;
+int notaAtual = 0;
+
+unsigned long inicioNota = 0;
+
+// Void setup
+
+void setup() {
+
+  lcd.begin(16, 2);
+
+  pinMode(BTN_UP, INPUT_PULLUP);
+  pinMode(BTN_DOWN, INPUT_PULLUP);
+  pinMode(BTN_PLAY, INPUT_PULLUP);
+  pinMode(BTN_STOP, INPUT_PULLUP);
+
+  pinMode(BUZZ, OUTPUT);
+  pinMode(LED_ON, OUTPUT);
+  pinMode(LED_OFF, OUTPUT);
+
+  digitalWrite(LED_ON, LOW);
+  digitalWrite(LED_OFF, HIGH);
+
+  telaMenu();
+}
+
+// void loop
+
+void loop() {
+
+  verificarBotoes();
+
+  if (sistema == PLAYING) {
+    tocarMusica();
+  }
+}
+
+// leitura dos botoes
+
+void verificarBotoes() {
+
+  if (sistema == MENU) {
+
+    if (pressionado(BTN_UP)) {
+
+      musicaAtual++;
+
+      if (musicaAtual > 4) {
+        musicaAtual = 0;
+      }
+
+      telaMenu();
+    }
+
+    if (pressionado(BTN_DOWN)) {
+
+      musicaAtual--;
+
+      if (musicaAtual < 0) {
+        musicaAtual = 4;
+      }
+
+      telaMenu();
+    }
+  }
+
+  if (pressionado(BTN_PLAY)) {
+
+    if (sistema == MENU) {
+
+      iniciarPlayer();
+
+    } else if (sistema == PLAYING) {
+
+      sistema = PAUSE;
+
+      noTone(BUZZ);
+
+      digitalWrite(LED_ON, LOW);
+      digitalWrite(LED_OFF, HIGH);
+
+      lcd.setCursor(0,0);
+      lcd.print(">>>PAUSADO<<<");
+
+    } else {
+
+      sistema = PLAYING;
+
+      digitalWrite(LED_ON, HIGH);
+      digitalWrite(LED_OFF, LOW);
+
+      lcd.setCursor(0,0);
+      lcd.print(">>>TOCANDO<<<");
+    }
+  }
+
+  if (pressionado(BTN_STOP)) {
+    resetPlayer();
+  }
+}
+
+// verifica clique
+
+bool pressionado(int botao) {
+
+  if (digitalRead(botao) == LOW) {
+
+    delay(120);
+
+    return true;
+  }
+
+  return false;
+}
+
+// iniciar musica
+
+void iniciarPlayer() {
+
+  sistema = PLAYING;
+
+  notaAtual = 0;
+
+  inicioNota = millis();
+
+  digitalWrite(LED_ON, HIGH);
+  digitalWrite(LED_OFF, LOW);
+
+  lcd.clear();
+
+  lcd.print(">>>TOCANDO<<<");
+
+  lcd.setCursor(0,1);
+
+  lcd.print(playlist[musicaAtual].nome);
+
+  tocarNota();
+}
+
+// tocar nota atual
+
+void tocarNota() {
+
+  int nota = playlist[musicaAtual].dados[notaAtual][0];
+
+  if (nota != 0) {
+    tone(BUZZ, nota);
+  }
+}
+
+// controle principal da musica
+
+void tocarMusica() {
+
+  if (notaAtual >= playlist[musicaAtual].quantidade) {
+
+    resetPlayer();
+
+    return;
+  }
+
+  unsigned long agora = millis();
+
+  int duracao = playlist[musicaAtual].dados[notaAtual][1];
+
+  if (agora - inicioNota >= duracao) {
+
+    noTone(BUZZ);
+
+    notaAtual++;
+
+    inicioNota = agora;
+
+    if (notaAtual < playlist[musicaAtual].quantidade) {
+
+      tocarNota();
+    }
+  }
+}
+
+// parar musica
+
+void resetPlayer() {
+
+  sistema = MENU;
+
+  noTone(BUZZ);
+
+  digitalWrite(LED_ON, LOW);
+  digitalWrite(LED_OFF, HIGH);
+
+  lcd.clear();
+
+  lcd.print("!!!PARAR!!!");
+
+  delay(500);
+
+  telaMenu();
+}
+
+// mostrar menu
+
+void telaMenu() {
+
+  lcd.clear();
+
+  lcd.print("Escolha:");
+
+  lcd.setCursor(0,1);
+
+  lcd.print("-> ");
+
+  lcd.print(playlist[musicaAtual].nome);
+}
