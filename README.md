@@ -1,4 +1,4 @@
-<h1>Relatório do projeto de Digital Experience Ultimate</h1>h1>
+<h1>Relatório do projeto de Digital Experience Ultimate</h1>
 
 <br>
 <br>
@@ -7,8 +7,8 @@
 
 
 
-#Tema:
-#Reprodutor de músicas
+<h2>Tema:
+<h2>Reprodutor de músicas
 <br>
 <br>
 <br>
@@ -27,7 +27,7 @@
 
 
 
-###Pedro Palmieri Louro<br>
+<h3>Pedro Palmieri Louro<br>
 <br>
 <br>
 
