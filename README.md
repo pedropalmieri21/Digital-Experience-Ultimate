@@ -8,7 +8,7 @@
 
 
 
-<h2>Tema:
+<h2 align="center">Tema:
 <h2>Reprodutor de músicas
 <br>
 <br>
