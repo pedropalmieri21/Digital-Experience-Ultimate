@@ -68,14 +68,14 @@ Depois disso, fui implementando os botões de navegação e testando cada um sep
 
 
 <h2>Teste do menu<br>
-Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br>
+Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br><br>
 
 <img width="439" height="196" alt="foto 2" src="https://github.com/user-attachments/assets/ae198827-dbb4-49bd-bf2f-7c7ec2b93805" />
 
 <img width="440" height="196" alt="foto 3" src="https://github.com/user-attachments/assets/fc4ea8a4-fef5-441d-8ed8-ef9804091ed6" />
 
 <h2>Teste de reprodução<br>
-<h3>Depois, eu testei a reprodução das músicas utilizando o buzzer, verificando se as melodias estavam sendo executadas corretamente.<br>
+<h3>Depois, eu testei a reprodução das músicas utilizando o buzzer, verificando se as melodias estavam sendo executadas corretamente.<br><br>
 
 <img width="287" height="156" alt="Foto 4" src="https://github.com/user-attachments/assets/2d215c02-d08a-4564-98f1-b76d9d2c6677" />
 
@@ -83,7 +83,7 @@ Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para 
 
 
 <h2>Teste de stop<br>
-<h3>Também testei o botão de stop, que deveria interromper a música e voltar para o menu principal.<br>
+<h3>Também testei o botão de stop, que deveria interromper a música e voltar para o menu principal.<br><br>
 
 <img width="439" height="196" alt="foto 6" src="https://github.com/user-attachments/assets/34069ea9-dde5-44e6-97e9-b7ae75fbe3d9" />
 
