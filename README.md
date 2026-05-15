@@ -1,11 +1,18 @@
 Relatório do projeto de Digital Experience Ultimate
 
-
+<br>
+<br>
+<br>
+<br>
 
 
 
 Tema:
 Reprodutor de músicas
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -21,8 +28,12 @@ Reprodutor de músicas
 
 
 Pedro Palmieri Louro<br>
+<br>
+<br>
 
 52.225.012-5<br>
+<br>
+<br>
 Introdução
 Neste projeto, eu desenvolvi um reprodutor de músicas utilizando o Arduino UNO, com o objetivo de simular um pequeno player de áudio capaz de tocar melodias armazenadas na memória do microcontrolador. A ideia principal foi criar um sistema interativo em que o usuário pudesse navegar entre diferentes músicas, selecionar uma faixa e controlar a reprodução utilizando botões. Para isso, utilizei um display LCD 16x2 para exibir o menu e o nome das músicas selecionadas.
 O problema que eu precisava resolver era criar um sistema funcional que reproduzisse músicas de forma organizada, permitindo também controle de play, pause e stop, além de indicar o estado do sistema por meio de LEDs.
