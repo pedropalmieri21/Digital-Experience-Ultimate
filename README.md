@@ -42,7 +42,9 @@
 O problema que eu precisava resolver era criar um sistema funcional que reproduzisse músicas de forma organizada, permitindo também controle de play, pause e stop, além de indicar o estado do sistema por meio de LEDs.
 Os principais objetivos do projeto foram: Criar um menu de seleção de músicas em um LCD 16x2, permitir navegação entre músicas com botões, reproduzir melodias armazenadas na memória do Arduino, implementar controle de reprodução (play, pause e stop), utilizar LEDs para indicar o estado do sistema e desenvolver um projeto funcional utilizando Arduino UNO.<br>
 
-<h1>Metodologia<br>
+<h1 align="center">
+  Metodologia
+</h1>
 <h2>Materiais utilizados<br>
 <h3>Os materiais que eu utilizei no projeto foram:<br>
 1 Arduino UNO<br>
@@ -59,7 +61,9 @@ Depois disso, fui implementando os botões de navegação e testando cada um sep
 
 
 
-<h1>Experimentos<br>
+<h1 align="center">
+  Experimentos
+</h1>
 <h3>Durante o desenvolvimento, eu realizei vários testes para garantir que o projeto estava funcionando corretamente.<br>
 <h2>Teste do menu<br>
 Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para verificar se a navegação entre as músicas estava funcionando.<br>
@@ -79,7 +83,9 @@ Primeiro, eu testei o funcionamento do LCD junto com os botões UP e DOWN, para 
 
 
 
-<h1>Tecnologias utilizadas<br>
+<h1 align="center">
+  Tecnologias Utilizadas
+</h1>
 <h3>As tecnologias que eu utilizei no projeto foram:<br>
 Linguagem C++ <br>
 Arduino UNO<br>
@@ -87,7 +93,9 @@ Tinkercad<br>
 Biblioteca LiquidCrystal para controle do LCD<br>
 Função tone() para geração de som no buzzer<br>
 
-<h1>Conclusão<br>
+<h1 align="center">
+  Conclusão
+</h1>
 <h3>Com este projeto, eu consegui desenvolver um reprodutor de músicas funcional utilizando Arduino, atendendo a todos os requisitos propostos.
 Durante o desenvolvimento, eu consegui entender melhor como funcionam entradas e saídas digitais, controle de tempo e organização de sistemas embarcados.
 A principal dificuldade que eu encontrei foi fazer com que a reprodução da música não bloqueasse o funcionamento dos botões. No começo, o sistema ficava travado durante a execução da música, mas isso foi resolvido quando eu reorganizei o código utilizando uma estrutura baseada em estados.<br>
